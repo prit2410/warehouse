@@ -1,0 +1,6 @@
+{
+  "backend_dir": "backend",
+  "frontend_dir": "frontend",
+  "readiness_path": "/health/",
+  "post_migrate_commands": ["python manage.py seed_demo"]
+}
